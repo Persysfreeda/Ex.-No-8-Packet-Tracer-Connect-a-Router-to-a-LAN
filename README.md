@@ -118,7 +118,7 @@ ________________________________________<br>
 
 <img width="1920" height="1200" alt="Screenshot 2026-11-26 161322" src="https://github.com/user-attachments/assets/982a99bc-f48b-439b-9d95-5c044f6e9302" />
 <img width="1920" height="1200" alt="Screenshot 2026-11-26 161337" src="https://github.com/user-attachments/assets/90bc7fdd-1644-4865-ab57-e9fb7c78c5cc" />
-<img width="1920" height="1200" alt="Screenshot 2026-11-26 161337" src="https://github.com/user-attachments/assets/56a0ab9a-5f27-4af6-aaa4-d1bd4929d114" />
+<img width="1920" height="1200" alt="Screenshot 2026-11-26 161419" src="https://github.com/user-attachments/assets/b0a47524-8cbd-49c6-8185-339cbd36fa03" />
 
 •	show ip interface brief on R1 and R2 (after configuration)<br>
 •	show ip route on R1 and R2<br>
