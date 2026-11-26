@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 26.11.26
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,7 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1918" height="1198" alt="Screenshot 2026-11-26 161148" src="https://github.com/user-attachments/assets/7e4bc114-e154-40da-a4ae-54bc81b4554f" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -109,8 +110,16 @@ ________________________________________<br>
 •	DCE timing (if applicable): clock rate 64000<br>
 •	Show/verify: show interfaces, show interfaces serial 0/0/0, show interfaces g0/0, show ip interface brief, show ip route<br>
 •	Save: copy running-config startup-config / wr <br>
+
 ________________________________________<br>
+
 # Output (Attach Screenshots)
+
+
+<img width="1920" height="1200" alt="Screenshot 2026-11-26 161322" src="https://github.com/user-attachments/assets/982a99bc-f48b-439b-9d95-5c044f6e9302" />
+<img width="1920" height="1200" alt="Screenshot 2026-11-26 161337" src="https://github.com/user-attachments/assets/90bc7fdd-1644-4865-ab57-e9fb7c78c5cc" />
+<img width="1920" height="1200" alt="Screenshot 2026-11-26 161337" src="https://github.com/user-attachments/assets/56a0ab9a-5f27-4af6-aaa4-d1bd4929d114" />
+
 •	show ip interface brief on R1 and R2 (after configuration)<br>
 •	show ip route on R1 and R2<br>
 •	Successful ping PC1 → PC4; R2 → PC2<br>
